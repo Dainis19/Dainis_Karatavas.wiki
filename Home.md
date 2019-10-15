@@ -1,4 +1,4 @@
 # Sveicināti manā wiki par Python karātāvu projektu.
 
 Projektu uzzsāku veidot 2019. Gada 1.Oktobrī. 
-Sāku domāt blokshēmu programmai: 
+Sāku domāt blokshēmu programmai: ![](https://github.com/Dainis19/Dainis_Karatavas/blob/master/Blokshema.png)
